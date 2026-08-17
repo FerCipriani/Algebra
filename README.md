@@ -1,4 +1,4 @@
-# Estructuras algebraicas, Guía conceptual
+# Estructuras Algebraicas, guía conceptual
 
 ---
 
