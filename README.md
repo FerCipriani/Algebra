@@ -491,7 +491,7 @@ Que en espacios vectoriales sirva cualquier subespacio, y en anillos haga falta 
 
 Núcleo, imagen, cociente e isomorfismo son la maquinaria que convierte axiomas en teoremas; sin ella las definiciones serían inertes. Su ensamblaje central es el **teorema de isomorfismo**:
 
-$$S / \ker(f) \;\cong\; \mathrm{im}(f)$$
+$$S / \ker(f) \cong \mathrm{im}(f)$$
 
 En palabras: si a la estructura de partida se le declara irrelevante exactamente lo que la función aplasta, lo que queda es idéntico a lo que la función alcanza. En espacios vectoriales, esto *es* el teorema de la dimensión ya conocido:
 
