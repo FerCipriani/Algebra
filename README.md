@@ -413,7 +413,7 @@ Este es el concepto que da sentido preciso a "tener la misma estructura", y el q
 
 > **Núcleo e imagen**
 >
-> $$\ker(f) = \lbrace a \in S : f(a) = e \rbrace \qquad \operatorname{im}(f) = \lbrace f(a) : a \in S \rbrace$$
+> $$\ker(f) = \lbrace a \in S : f(a) = e \rbrace \qquad \mathrm{im}(f) = \lbrace f(a) : a \in S \rbrace$$
 >
 > El *núcleo* es el conjunto de elementos que $f$ manda al neutro: mide cuánta información aplasta la función. La *imagen* es el conjunto de valores efectivamente alcanzados: mide cuánto del destino se cubre.
 >
@@ -491,11 +491,11 @@ Que en espacios vectoriales sirva cualquier subespacio, y en anillos haga falta 
 
 Núcleo, imagen, cociente e isomorfismo son la maquinaria que convierte axiomas en teoremas; sin ella las definiciones serían inertes. Su ensamblaje central es el **teorema de isomorfismo**:
 
-$$S / \ker(f) \;\cong\; \operatorname{im}(f)$$
+$$S / \ker(f) \;\cong\; \mathrm{im}(f)$$
 
 En palabras: si a la estructura de partida se le declara irrelevante exactamente lo que la función aplasta, lo que queda es idéntico a lo que la función alcanza. En espacios vectoriales, esto *es* el teorema de la dimensión ya conocido:
 
-$$\dim V = \dim \ker(f) + \dim \operatorname{im}(f)$$
+$$\dim V = \dim \ker(f) + \dim \mathrm{im}(f)$$
 
 El mismo enunciado, palabra por palabra, vale para grupos, anillos y módulos. Se demuestra una vez y se usa en todas partes: es el ejemplo modelo de lo que se afirma a continuación.
 
@@ -896,7 +896,7 @@ Entre paréntesis, la sección donde el término se define.
 | **Semigrupo** | Magma asociativo. | §9 |
 | **Subestructura** | Subconjunto cerrado que reproduce la misma estructura. | §7.1 |
 | **Subgrupo normal** | Subgrupo por el que se puede cocientar. | §7.4 |
-| **Teorema de isomorfismo** | $S/\ker(f) \cong \operatorname{im}(f)$. | §7.5 |
+| **Teorema de isomorfismo** | $S/\ker(f) \cong \mathrm{im}(f)$. | §7.5 |
 | **Torsión** | Elementos no nulos anulados por un escalar no nulo. | §11 |
 | **Unidad** | Elemento invertible dentro de una estructura donde no todos lo son. | §5.2 |
 
