@@ -1,8 +1,4 @@
-# Estructuras algebraicas
-
-> Guía conceptual: qué son, cómo se componen, cómo se ordenan y por qué existen.
-
-**Cómo leer este documento.** Ningún término se usa antes de haber sido definido. Cada definición aparece con su enunciado formal, su traducción en palabras, un ejemplo que la cumple y —cuando aclara algo— un contraejemplo que no. Las referencias entre secciones se indican con §. El [glosario](#18-glosario) final remite a la sección donde cada término fue definido.
+# Estructuras algebraicas, Guía conceptual
 
 ---
 
